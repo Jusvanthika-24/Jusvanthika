@@ -36,8 +36,3 @@ npm run lint
 npm run build
 ```
 
-## Deployment (GitHub + Vercel)
-
-1. Push this repository to GitHub.
-2. Import the repository in [Vercel](https://vercel.com) (Vite preset is auto-detected; `vercel.json` is preconfigured).
-3. Deploy.
